@@ -1,0 +1,7 @@
+<!-- Pegar dentro de <dict> en ios/Runner/Info.plist -->
+<key>NSCameraUsageDescription</key>
+<string>Usamos la cámara para escanear el código QR de tu reporte.</string>
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Usamos tu ubicación para marcar dónde ocurrió el reporte.</string>
+<key>NSMicrophoneUsageDescription</key>
+<string>Usamos el micrófono para dictar tus observaciones.</string>
